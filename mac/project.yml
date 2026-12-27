@@ -1,0 +1,56 @@
+name: PhotoPorterMac
+
+options:
+  bundleIdPrefix: app.joshlabs
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.4"
+    CURRENT_PROJECT_VERSION: "5"
+    DEVELOPMENT_TEAM: YOUR_TEAM_ID
+    CODE_SIGN_STYLE: Automatic
+
+targets:
+  PhotoPorterMac:
+    type: application
+    platform: macOS
+    sources:
+      - path: PhotoPorterMac
+        excludes:
+          - Info.plist
+      - path: ../ios/PhoneXfer/Protocol
+    dependencies:
+      - sdk: libsqlite3.tbd
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.joshlabs.phonexfer.mac
+        INFOPLIST_FILE: PhotoPorterMac/Info.plist
+        CODE_SIGN_ENTITLEMENTS: PhotoPorterMac/PhotoPorterMac.entitlements
+        ENABLE_APP_SANDBOX: "YES"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    entitlements:
+      path: PhotoPorterMac/PhotoPorterMac.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.network.server: true
+        com.apple.security.network.client: true
+        com.apple.security.files.downloads.read-write: true
+        com.apple.security.assets.pictures.read-write: true
+        com.apple.security.assets.movies.read-write: true
+
+  PhotoPorterMacTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: PhotoPorterMacTests
+      - path: ../ios/PhoneXfer/Protocol
+    dependencies:
+      - target: PhotoPorterMac
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.joshlabs.phonexfer.mac.tests
+        GENERATE_INFOPLIST_FILE: "YES"

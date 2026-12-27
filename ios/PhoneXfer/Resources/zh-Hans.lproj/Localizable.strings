@@ -1,0 +1,68 @@
+"role_send" = "发送";
+"back" = "返回";
+
+"need_photo_access" = "需要「所有照片」权限才能找到要传的新照片和视频。";
+"grant_photo_access" = "允许访问照片";
+"limited_access_hint" = "现在只授权了选中的几项，新的扫不到。去设置里改成「所有照片」。";
+
+"section_dest" = "接收端";
+"section_pick" = "发一次";
+"section_settings" = "设置";
+"section_ledger" = "账本";
+"peer_active" = "正在发这台";
+"listening" = "%1$@:%2$ld";
+"queue_waiting" = "待传 %ld 个";
+"queue_clear" = "没有待传的";
+"xfer_checking" = "校验 %@";
+
+"pair_hint" = "phonexfer/1/token/ip/port";
+"scan_qr" = "扫码";
+"save_pair" = "保存";
+"paired_to" = "接收端 %1$@:%2$ld";
+"paired_named" = "接收端 %1$@ · %2$@:%3$ld";
+"add_peer" = "加一台";
+"switch_peer" = "换一台接收";
+
+"source_all_new" = "来源：全部新照片和视频";
+"source_current" = "来源：%1$@";
+"source_multi" = "来源：%1$@ 等 %2$ld 个相册";
+"source_change" = "选相册";
+"source_pick_title" = "选来源相册（可多选）";
+"source_count" = "%ld 个";
+"source_unpick" = "已选中";
+"source_save" = "保存（%1$ld 个相册 · %2$ld 个全传）";
+"source_save_none" = "保存（不选相册，只传新照片和视频）";
+"source_loading" = "读取相册…";
+"source_empty" = "没有相册";
+"source_hint" = "这里选的相册会记成固定来源，里面新旧都会一直传。一个都不选则只传开启发送之后新增的。";
+
+"pick_photos" = "照片";
+"pick_files" = "文件";
+"pick_folder" = "目录";
+"pick_hint" = "这里选的只发一次，不会记成来源。";
+"picked_working" = "正在准备…";
+"picked_added" = "已加入 %ld 个";
+"picked_skipped" = "，%ld 个放不下（本机空间不够）";
+"cancel_picked" = "取消本次发送";
+
+"hotspot_hint" = "没有 WiFi 也能传：发送端开热点，接收端连进来。";
+"auto_delete" = "确认接收后删原件";
+"auto_delete_prompts" = "iOS 每批会问一次才删。不同意就留在「已传」。";
+
+"tab_pending" = "未传 %ld";
+"tab_sent" = "已传 %ld";
+"tab_deleted" = "已删 %ld";
+"delete_sent" = "删除已传原件";
+"ledger_empty" = "这里还是空的";
+"photo_meta" = "%1$@ · %2$lld KB";
+
+"notify_need_pair" = "请扫接收端二维码";
+"notify_need_net" = "当前网络不允许传输";
+"notify_finding" = "正在找接收端…";
+"notify_idle" = "空闲 · 待传 %ld";
+"notify_sending" = "正在传 %@";
+
+"section_about" = "关于";
+"about_site" = "官网";
+"about_feedback" = "反馈";
+"about_version" = "版本";

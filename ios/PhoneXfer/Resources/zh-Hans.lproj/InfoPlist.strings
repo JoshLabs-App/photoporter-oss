@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "相册传送";
+"NSPhotoLibraryUsageDescription" = "读取相册，把照片拷到已配对的手机。";
+"NSCameraUsageDescription" = "扫接收端显示的配对二维码。";
+"NSLocalNetworkUsageDescription" = "在当前 WiFi 上找到已配对的手机，把照片拷过去。";

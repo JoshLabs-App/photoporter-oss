@@ -1,0 +1,68 @@
+"role_send" = "Send";
+"back" = "Back";
+
+"need_photo_access" = "Needs access to all photos so it can find new photos and videos to copy.";
+"grant_photo_access" = "Allow photo access";
+"limited_access_hint" = "Only selected items are shared, so new ones will not be picked up. Change it to All Photos in Settings.";
+
+"section_dest" = "Receiver";
+"section_pick" = "Send once";
+"section_settings" = "Settings";
+"section_ledger" = "Ledger";
+"peer_active" = "Sending to this one";
+"listening" = "%1$@:%2$ld";
+"queue_waiting" = "%ld waiting to send";
+"queue_clear" = "Nothing waiting";
+"xfer_checking" = "Checking %@";
+
+"pair_hint" = "phonexfer/1/token/ip/port";
+"scan_qr" = "Scan";
+"save_pair" = "Save";
+"paired_to" = "Receiver %1$@:%2$ld";
+"paired_named" = "Receiver %1$@ · %2$@:%3$ld";
+"add_peer" = "Add one";
+"switch_peer" = "Switch receiver";
+
+"source_all_new" = "Source: all new photos and videos";
+"source_current" = "Source: %1$@";
+"source_multi" = "Source: %1$@ and %2$ld more albums";
+"source_change" = "Pick albums";
+"source_pick_title" = "Source albums";
+"source_count" = "%ld items";
+"source_unpick" = "Selected";
+"source_save" = "Save (%1$ld albums · %2$ld items)";
+"source_save_none" = "Save (no album, new photos and videos only)";
+"source_loading" = "Reading albums…";
+"source_empty" = "No albums";
+"source_hint" = "Albums picked here are kept as a fixed source — old and new keep transferring. Pick none to send only what is new after Send is on.";
+
+"pick_photos" = "Photos";
+"pick_files" = "Files";
+"pick_folder" = "Folder";
+"pick_hint" = "Picks here are sent once and not kept as a source.";
+"picked_working" = "Preparing…";
+"picked_added" = "Queued %ld";
+"picked_skipped" = ", %ld did not fit (no room on this phone)";
+"cancel_picked" = "Cancel one-time send";
+
+"hotspot_hint" = "No Wi-Fi? Turn on a hotspot here and let the receiver join it.";
+"auto_delete" = "Delete original after receipt";
+"auto_delete_prompts" = "iOS asks before deleting, once per batch. Declining keeps them as sent.";
+
+"tab_pending" = "To send %ld";
+"tab_sent" = "Sent %ld";
+"tab_deleted" = "Deleted %ld";
+"delete_sent" = "Delete sent originals";
+"ledger_empty" = "Nothing here";
+"photo_meta" = "%1$@ · %2$lld KB";
+
+"notify_need_pair" = "Scan the receiver's QR code";
+"notify_need_net" = "This network is not allowed";
+"notify_finding" = "Looking for the receiver…";
+"notify_idle" = "Idle · %ld to send";
+"notify_sending" = "Sending %@";
+
+"section_about" = "About";
+"about_site" = "Website";
+"about_feedback" = "Feedback";
+"about_version" = "Version";

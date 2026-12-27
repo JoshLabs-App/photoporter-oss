@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "PhotoPorter";
+"NSPhotoLibraryUsageDescription" = "Reads your photos so it can copy them to the paired phone.";
+"NSCameraUsageDescription" = "Scans the pairing QR code shown by the receiving phone.";
+"NSLocalNetworkUsageDescription" = "Finds the paired phone on this Wi-Fi network to copy photos to it.";

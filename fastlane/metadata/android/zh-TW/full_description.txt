@@ -1,0 +1,26 @@
+相冊傳送是 Android 手機、iPhone、Mac 之間的局域網傳輸工具。經 Wi‑Fi 或熱點拷照片、影片和手選檔案——沒有帳號、沒有公網中繼。
+
+各端
+• Android — 可發可收：與 Android、iPhone 或 Mac 收箱互傳
+• iPhone — 傳送到 Android 手機或 Mac 收箱機
+• Mac — 收箱機：接收 Android 與 iPhone 發送端
+
+怎麼用
+1. 收箱機（Android 手機或 Mac）打開 App，選「接收」
+2. 發送端（Android 或 iPhone）選「發送」，掃 QR 碼配對
+3. App 在前台時，新照片新影片（或你選中的相簿）自動拷過去
+4. 也可以手選檔案或整個目錄發一次
+
+功能
+• Android、iPhone、Mac 同一套協議
+• 一個 App 兩個角色：發送 / 接收（Android）
+• 相簿有什麼傳什麼，不用再挑照片還是影片
+• 掃碼配對一次；換 IP、換 Wi‑Fi 不用重掃
+• 接收端校驗 SHA‑256 通過後才記「已傳」
+• 手選檔案、目錄或相簿裡幾項，發完即止
+• 中英隨系統
+• 拷貝，不是雙向同步
+
+隱私：傳輸不出局域網。詳見 https://joshlabs.app/photo-porter/privacy/
+
+支援：hello@joshlabs.app

@@ -1,0 +1,19 @@
+"role_receive" = "Receive";
+"device_name" = "This Mac";
+"label_address" = "Address";
+"label_received" = "Received";
+"inbox_path" = "Photos → Pictures/PhoneInbox · Videos → Movies/PhoneInbox · Files → Downloads/PhoneInbox";
+"qr_cd" = "Pairing code";
+"inbox_folders" = "Inbox folders";
+"inbox_recent" = "Recent";
+"inbox_empty" = "Nothing yet";
+"inbox_root_photos" = "Photos";
+"inbox_root_movies" = "Videos";
+"inbox_root_files" = "Files";
+"source_count" = "%ld items";
+"reveal_finder" = "Show in Finder";
+
+"section_about" = "About";
+"about_site" = "Website";
+"about_feedback" = "Feedback";
+"about_version" = "Version";

@@ -1,0 +1,19 @@
+"role_receive" = "接收";
+"device_name" = "本机";
+"label_address" = "地址";
+"label_received" = "已收";
+"inbox_path" = "照片 → 图片/PhoneInbox · 视频 → 影片/PhoneInbox · 文件 → 下载/PhoneInbox";
+"qr_cd" = "配对码";
+"inbox_folders" = "收件目录";
+"inbox_recent" = "最近收到";
+"inbox_empty" = "还没有";
+"inbox_root_photos" = "图片";
+"inbox_root_movies" = "影片";
+"inbox_root_files" = "文件";
+"source_count" = "%ld 项";
+"reveal_finder" = "在 Finder 中显示";
+
+"section_about" = "关于";
+"about_site" = "官网";
+"about_feedback" = "反馈";
+"about_version" = "版本";
